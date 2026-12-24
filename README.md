@@ -1,4 +1,4 @@
-# USB Digital Interface IC
+# USB Digital Interface
 
 **Interfaccia USB universale per modi digitali e controllo CAT/CI-V per apparati Icom (e non solo).**
 
@@ -39,7 +39,7 @@ Grazie a un semplice ponticello (J5), la stessa scheda può essere configurata p
 
 - **`Enclouser/`**: file STL per la stampa 3D del contenitore su misura.
 - **`USB interface Simple andsolder/`**: schema elettrico, PCB e file di progetto (KiCad).
-- **`README.md`**: questo file.
+
 
 ---
 
@@ -79,8 +79,4 @@ Questo progetto è rilasciato sotto licenza **MIT**. Sentiti libero di usarlo, m
 
 ---
 
-## 🙏 Ringraziamenti
 
-Un grazie speciale a tutti gli iscritti al canale e a chi contribuisce con suggerimenti e miglioramenti.
-
-**Mandi!** 🇮🇹
