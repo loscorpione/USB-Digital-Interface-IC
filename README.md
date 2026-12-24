@@ -10,8 +10,8 @@ Grazie a un semplice ponticello (J5), la stessa scheda può essere configurata p
 ## 📺 Video del progetto
 
 <p align="center">
-  <a href="https://youtu.be/RLuy1z0uWSg">
-    <img src="https://img.youtube.com/vi/RLuy1z0uWSg/maxresdefault.jpg" width="700">
+  <a href="https://youtu.be/qfx9v124tG4">
+    <img src="https://img.youtube.com/vi/qfx9v124tG4/maxresdefault.jpg" width="700">
   </a>
 </p>
 
