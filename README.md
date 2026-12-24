@@ -7,6 +7,15 @@ Questo progetto nasce dall'esigenza di collegare radio datate (come la mia Icom 
 Grazie a un semplice ponticello (J5), la stessa scheda può essere configurata per funzionare con **Icom (CI-V)** o con **Kenwood/Yaesu (CAT con TX/RX separati)**.
 
 ---
+## 📺 Video del progetto
+
+<p align="center">
+  <a href="https://youtu.be/RLuy1z0uWSg">
+    <img src="https://img.youtube.com/vi/RLuy1z0uWSg/maxresdefault.jpg" width="700">
+  </a>
+</p>
+
+---
 
 ## ✨ Caratteristiche principali
 
@@ -67,11 +76,7 @@ Grazie a un semplice ponticello (J5), la stessa scheda può essere configurata p
 
 ---
 
-## 🎥 Video di presentazione
 
-Guarda il video completo sul canale YouTube: [link al video]
-
----
 
 ## 📜 Licenza
 
